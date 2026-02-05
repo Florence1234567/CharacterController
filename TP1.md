@@ -1,0 +1,5 @@
+Ajouts
+Pour ce travail, j'ai decide d'implementer le Coyote Time au Jump du Character Controller. J'ai mis 0.1s et 1s comme temps de réaction afin de bien le tester. Ensuite, j'ai implemente un dash durant 0.2s ayant un cooldown de 3s afin de ne pas pouvoir l'utiliser trop rapidement (right click de la souris). Finalement, toutes les autres fonctionnalites telles que le sprint, le glissement sur les murs et le slope boosting sont inclues.
+
+Niveau
+Pour le petit niveau, j'ai modifie la map DevGym afin de tester chaque element. Premierement, il y a trois murs avec des angles differents afin de tester le glissement. Par la suite, il y a deux rampes afin de tester le slope boosting. Celle en rose peut etre grimpe par le Character Controller, tandis que la rouge ne peut pas l'etre. A gauche, j'ai ajoute des murs afin de tester le dash. Le cooldown est de 1.5s, alors cela permet de traverser les murs tres rapidement. Pour finir, a droite, j'ai mis un obstacle du meme genre afin de tester le Coyote Time.
